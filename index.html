@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Bouquet For You</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Sacramento&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- INTRO SCREEN -->
+    <div class="intro-screen" id="introScreen">
+        <div class="sparkles-container" id="sparklesContainer"></div>
+        <div class="envelope-wrapper" id="envelopeWrapper">
+            <div class="envelope">
+                <div class="flap"></div>
+                <div class="letter-preview">
+                    <p>For Yusra 💕</p>
+                </div>
+            </div>
+            <p class="tap-text">Tap to open your bouquet...</p>
+        </div>
+    </div>
+
+    <!-- FLOWER CURTAIN (slides down over intro, then splits open) -->
+    <div id="flowerCurtain">
+        <div class="fc-panel fc-left">
+            <div class="fc-bg"></div>
+        </div>
+        <div class="fc-panel fc-right">
+            <div class="fc-bg"></div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content hidden" id="mainContent">
+
+        <!-- Floating background flowers -->
+        <div class="floating-flowers" aria-hidden="true">
+            <span class="float-flower" style="--delay:0s;   --x:8%">🌸</span>
+            <span class="float-flower" style="--delay:1.2s; --x:88%">🌺</span>
+            <span class="float-flower" style="--delay:2.4s; --x:48%">🌷</span>
+            <span class="float-flower" style="--delay:0.6s; --x:22%">🌹</span>
+            <span class="float-flower" style="--delay:1.8s; --x:72%">🌸</span>
+            <span class="float-flower" style="--delay:3s;   --x:35%">🌺</span>
+            <span class="float-flower" style="--delay:0.3s; --x:60%">🌷</span>
+        </div>
+
+        <!-- HERO -->
+        <header class="flower-bg">
+            <div class="overlay-text reveal">
+                <h1 class="shimmer-text">Happy Birthday, My Love</h1>
+                <p class="hero-sub">Scroll down to explore</p>
+                <div class="scroll-indicator">
+                    <span></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- LETTER + MUSIC -->
+        <section class="letter-section">
+            <div class="card-container reveal">
+                <div class="text-side">
+                    <span class="date">June 9, 2026</span>
+                    <h2>To My Beautiful Fiancée Yusra,</h2>
+                    <p>May Allah bless you with the boundless happiness and serene peace that your soul has always
+                        deserved. ✨ </p>
+                    <p>You are a rare, exquisite gem—one whose true worth, breathtaking beauty, purity, and blessings
+                        are hidden from thenordinary world, but cherished deeply by me. 💎❤️ Happy
+                        Birthday!</p>
+                    <p>I am truly astonished and profoundly grateful to have you as my soon-to-be partner for life. You
+                        are the exact soul I always prayed for to walk side-by-side with me, anchoring each other
+                        through both the highest peaks and the lowest waves of this life. 🌊💞 My love for you is far
+                        too deep to ever be fully spoken; it is a promise that will unfold in every beautiful moment we
+                        share. I will love you, faithfully and endlessly, through all of life's seasons, no matter what
+                        happens. 🌹🕊️</p>
+                    <p class="signature">Forever Yours, Hamza</p>
+                </div>
+
+                <div class="music-side">
+                    <div class="spotify-mock">
+                        <!-- Album art with vinyl ring -->
+                        <div class="album-art-wrapper">
+                            <div class="vinyl-ring" id="vinylRing"></div>
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=300&auto=format&fit=crop"
+                                alt="Album Art" class="album-art" id="albumArt">
+                        </div>
+
+                        <div class="track-info">
+                            <h3>Tum Ho Toh</h3>
+                            <p>Arijit Singh · Saiyaraa</p>
+                        </div>
+
+                        <!-- Animated equalizer -->
+                        <div class="equalizer" id="equalizer">
+                            <div class="eq-bar"></div>
+                            <div class="eq-bar"></div>
+                            <div class="eq-bar"></div>
+                            <div class="eq-bar"></div>
+                            <div class="eq-bar"></div>
+                        </div>
+
+                        <div class="audio-control">
+                            <audio id="bgMusic" src="Tum Ho Toh Saiyaara 320 Kbps-[AudioTrimmer.com].mp3"
+                                preload="auto"></audio>
+                            <button id="playBtn" class="control-btn">
+                                <span class="btn-icon">▶</span>
+                                <span class="btn-label">Play Song</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="gallery-section">
+            <h2 class="section-title reveal">Our Favorite Moments</h2>
+            <div class="polaroid-grid">
+                <div class="polaroid reveal" style="--reveal-delay:0s">
+                    <img src="bouqet.jpg" alt="Bouquet">
+                    <p class="caption">Our beautiful bouquet 🌹</p>
+                </div>
+                <div class="polaroid reveal" style="--reveal-delay:0.18s">
+                    <video src="Gifts.mov" autoplay muted loop playsinline></video>
+                    <p class="caption">Surprise gifts 🎁</p>
+                </div>
+                <div class="polaroid reveal" style="--reveal-delay:0.36s">
+                    <video src="cake.mov" autoplay muted loop playsinline></video>
+                    <p class="caption">Happy Birthday Yusra 🎂</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="sea-footer">
+            <div class="footer-content reveal">
+                <p>Can't wait to celebrate many more with you.</p>
+                <div class="heart-beat">💕</div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
